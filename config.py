@@ -1,0 +1,3 @@
+GEMINI_API_KEY = "AIzaSyDyUdP8xCsgl-iNbd9nmtZq0Wijm9u2SbY"
+ASSISTANT_NAME = "Jarvis"
+DEFAULT_LANGUAGE = "en"
